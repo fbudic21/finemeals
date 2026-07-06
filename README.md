@@ -14,7 +14,7 @@ U root direktoriju: **docker-compose up -d postgres**
 U direktoriju finemeals-backend: **mvn spring-boot:run**
 
 ## 3. Pokretanje klijenta
-U direktoriju finemeals-frontend: **npm install**
+U direktoriju finemeals-frontend: **npm install** <br>
 Nakon završteka npm install komande: **npm run dev**
 
 ## 4. Dostupnost
