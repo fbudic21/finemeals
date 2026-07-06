@@ -18,5 +18,5 @@ U direktoriju finemeals-frontend: **npm install**
 Nakon završteka npm install komande: **npm run dev**
 
 ## 4. Dostupnost
-Poslužitelj je dostupan na: _http://localhost:8080_
+Poslužitelj je dostupan na: _http://localhost:8080_ <br>
 Klijent je dostupan na: _http://localhost:5173_
