@@ -1,0 +1,42 @@
+package edu.unizg.foi.diplomski.fbudic21.finemeals.domain.dto.spoonacular;
+
+import java.util.List;
+
+public record RecipeDTO(
+        Long id,
+        String title,
+        String image,
+        String imageType,
+        Integer servings,
+        Integer readyInMinutes,
+        Integer cookingMinutes,
+        Integer preparationMinutes,
+        String license,
+        String sourceName,
+        String sourceUrl,
+        String spoonacularSourceUrl,
+        Double healthScore,
+        Double spoonacularScore,
+        Double pricePerServing,
+        Boolean cheap,
+        Boolean dairyFree,
+        Boolean glutenFree,
+        Boolean ketogenic,
+        Boolean lowFodmap,
+        Boolean sustainable,
+        Boolean vegan,
+        Boolean vegetarian,
+        Boolean veryHealthy,
+        Boolean veryPopular,
+        Boolean whole30,
+        Integer weightWatcherSmartPoints,
+        String creditsText,
+        String summary,
+        String instructions,
+        List<String> cuisines,
+        List<String> diets,
+        List<String> dishTypes,
+        List<String> occasions,
+        List<RecipeIngredientDTO> extendedIngredients,
+        NutritionDTO nutrition
+) {}
